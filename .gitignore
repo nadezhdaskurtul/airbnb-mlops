@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+secretkeys.py
+.aws/
+
+# Data
+data/
+*.csv
+
+# Model artifacts
+*.pkl
+*.joblib
+artifacts/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Tests
+.pytest_cache/
+
+# macOS
+.DS_Store
